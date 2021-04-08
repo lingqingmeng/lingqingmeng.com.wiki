@@ -35,12 +35,16 @@ Our company will be needing a full stack blockchain engineer who will be respons
 |Must be fluent in English both verbal and written                                                                   |
 
 
-Develops role for automating production deployment of blockchain nodes including but not limited to Polkadot (Substrate), Bitcoin (bitcoind)
+### Job Responsibilities
 
-Must have at least 2 years experience managing a production cluster on Azure, AWS or GCP
+The ideal candidate will possess the following attributes
 
-Proficient in bash scripting, being able to provide environments for the following stacks: Rust Cargo, NPM, Yarn
+* Develops role for automating production deployment of blockchain nodes including but not limited to Polkadot (Substrate), Bitcoin (bitcoind)
 
-Proficient in Research, design, develop, and test blockchain technologies
+* Must have at least 2 years experience managing a production cluster on Azure, AWS or GCP
 
-Collaborate, brainstorm and help evaluate applications for new tools and technologies
+* Proficient in bash scripting, being able to provide environments for the following stacks: Rust Cargo, NPM, Yarn
+
+* Proficient in technology research, design, develop, and test blockchain technologies
+
+* Collaborate, brainstorm and help evaluate applications for new tools and technologies
