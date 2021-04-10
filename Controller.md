@@ -1,6 +1,6 @@
 ### Controller
 
-[**📋 Apply Now**](https://forms.decentral.finance)
+[**📋 Apply Now**](https://forms.office.com/Pages/ResponsePage.aspx?id=NUDr9X9oB0iJal9Op3XakW3JMY2bbupIj1QybeL2sL1UNE9TWk43UTNSVlEzNVg0MjE1MUFGQzRRQy4u)
 
 Company: Decentral Inc   
 Role: Corporate Controller   
